@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vinay Singh Rajpoot | Developer</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#1f1c2c,#928dab);
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:center;
+gap:40px;
+padding:15px;
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#ffd369;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+background:linear-gradient(45deg,#ffd369,#ff6f91);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+margin-top:10px;
+font-size:20px;
+}
+
+/* SECTION */
+section{
+padding:100px 20px;
+text-align:center;
+}
+
+.card{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(15px);
+padding:30px;
+margin:20px auto;
+width:85%;
+border-radius:20px;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+/* PROJECTS */
+.project{
+display:inline-block;
+width:250px;
+margin:15px;
+padding:20px;
+border-radius:15px;
+background:rgba(255,255,255,0.2);
+transition:0.3s;
+}
+
+.project:hover{
+transform:scale(1.05);
+}
+
+/* SKILLS */
+.skill{
+width:80%;
+margin:15px auto;
+text-align:left;
+}
+
+.bar{
+height:12px;
+background:rgba(255,255,255,0.2);
+border-radius:10px;
+margin-top:5px;
+}
+
+.bar div{
+height:12px;
+background:linear-gradient(90deg,#ffd369,#ff6f91);
+border-radius:10px;
+width:0;
+}
+
+/* BUTTON */
+button{
+padding:10px 20px;
+border:none;
+border-radius:25px;
+background:linear-gradient(45deg,#ffd369,#ff6f91);
+color:white;
+cursor:pointer;
+transition:0.3s;
+margin:5px;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+/* RATING */
+.stars span{
+font-size:30px;
+cursor:pointer;
+}
+
+.stars span:hover{
+color:gold;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:20px;
+margin-top:50px;
+background:rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#projects">Projects</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+<a href="#rating">Rating</a>
+</nav>
+
+<div class="hero" id="home">
+<h1>Vinay Singh Rajpoot</h1>
+<p>B.Tech CSE | Software Developer 🚀</p>
+</div>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>🚀 My Projects</h2>
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>Modern responsive personal website.</p>
+</div>
+
+<div class="project">
+<h3>Snake Game</h3>
+<p>HTML Canvas based game.</p>
+</div>
+
+<div class="project">
+<h3>AI Chatbot</h3>
+<p>JavaScript smart assistant.</p>
+</div>
+
+<div class="project">
+<h3>Student Management System</h3>
+<p>Basic CRUD project.</p>
+</div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>💻 Skills</h2>
+
+<div class="skill">
+HTML
+<div class="bar"><div data-width="90%"></div></div>
+</div>
+
+<div class="skill">
+CSS
+<div class="bar"><div data-width="85%"></div></div>
+</div>
+
+<div class="skill">
+JavaScript
+<div class="bar"><div data-width="80%"></div></div>
+</div>
+
+<div class="skill">
+C/C++
+<div class="bar"><div data-width="75%"></div></div>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="card">
+<h2>📞 Contact Me</h2>
+
+<p><b>Address:</b> Rajeev Nagar, Bhopal, MP</p>
+<p><b>Mobile:</b> 9179010904</p>
+<p><b>Email:</b> mrvinayrajpoot73@gmail.com</p>
+
+<a href="tel:9179010904">
+<button>📞 Call Me</button>
+</a>
+
+<a href="https://wa.me/919179010904" target="_blank">
+<button>💬 WhatsApp</button>
+</a>
+
+</div>
+</section>
+
+<!-- RATING -->
+<section id="rating">
+<div class="card">
+<h2>⭐ Rate My Website</h2>
+
+<div class="stars">
+<span onclick="rate(1)">★</span>
+<span onclick="rate(2)">★</span>
+<span onclick="rate(3)">★</span>
+<span onclick="rate(4)">★</span>
+<span onclick="rate(5)">★</span>
+</div>
+
+<p id="ratingText"></p>
+
+</div>
+</section>
+
+<footer>
+© 2026 Vinay Singh Rajpoot | All Rights Reserved
+</footer>
+
+<script>
+
+/* Skill Animation */
+window.addEventListener("scroll",()=>{
+document.querySelectorAll(".bar div").forEach(bar=>{
+let top=bar.getBoundingClientRect().top;
+if(top<window.innerHeight){
+bar.style.width=bar.getAttribute("data-width");
+}
+});
+});
+
+/* Rating Function */
+function rate(stars){
+document.getElementById("ratingText").innerHTML=
+"Thank you for giving "+stars+" ⭐ rating!";
+}
+
+</script>
+
+</body>
+</html>
